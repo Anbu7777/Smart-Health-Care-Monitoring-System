@@ -1,0 +1,18 @@
+# Arduino / IDE temporary files
+.DS_Store
+desktop.ini
+*.bak
+*.tmp
+build/
+.pio/
+*.elf
+*.bin
+*.map
+*.hex
+*.o
+*.d
+
+# Keep local secrets out of Git
+.env
+secrets.h
+credentials.h
